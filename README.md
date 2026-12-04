@@ -42,22 +42,22 @@ https://snack.expo.dev/@voduyanh/ghinhonhanh
 
 Nhập nội dung cần ghi nhớ vào ô văn bản và nhấn Lưu.
 
-![Lưu nội dung](Ảnh/Luu.png)
+![Lưu nội dung](evidence/Luu.png)
 
 ### 5.2. Kiểm tra chuỗi rỗng
 
 Để trống ô nhập liệu và nhấn Lưu.
 
-![Kiểm tra chuỗi rỗng](Ảnh/LuuChuoiRong.png)
+![Kiểm tra chuỗi rỗng](evidence/LuuChuoiRong.png)
 
 ### 5.3. Kiểm tra nội dung chỉ có khoảng trắng
 
 Nhập các dấu cách vào ô văn bản rồi nhấn Lưu.
 
-![Kiểm tra khoảng trắng](Ảnh/LuuKhoangTrang.png)
+![Kiểm tra khoảng trắng](evidence/LuuKhoangTrang.png)
 
 ### 5.4. Xóa nội dung
 
 Nhấn nút Xóa để đưa ứng dụng về trạng thái ban đầu.
 
-![Xóa nội dung](Ảnh/Xoa.png)
+![Xóa nội dung](evidence/Xoa.png)
