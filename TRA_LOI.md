@@ -133,7 +133,7 @@ Nhấn nút Xóa sau khi đã lưu nội dung
 
 ## THÔNG TIN NỘP BÀI
 
-- GitHub repository: https://github.com/voduyanhgalaxys4-code/VoDuyAnh---CNTT18A04/tree/main/React%20Native/react-native-pretest
+- GitHub repository: https://github.com/voduyanhgalaxys4-code/react-native-pretest.git
 - Commit khi hết giờ: [Chưa trả lời]
 - Đã đưa App.js: Có
 - Đã đưa TRA_LOI.md: Có
