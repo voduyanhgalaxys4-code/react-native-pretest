@@ -12,7 +12,7 @@ Chạy trên web Expo Snack
 
 https://snack.expo.dev/@voduyanh/ghinhonhanh
 
-**Bước 2:** Chờ Expo Snack tải mã nguồn và giao diện xem trước 
+**Bước 2:** Chờ Expo Snack tải giao diện xem trước 
 
 **Bước 3:** Quan sát giao diện ứng dụng trong phần Preview và thử các chức năng lưu, kiểm tra nội dung và xóa ghi nhớ
 
