@@ -2,7 +2,7 @@
 
 ## 1. Link ứng dụng Expo
 
-[https://snack.expo.dev/@voduyanh/ghinhonhanh]
+[[https://snack.expo.dev/@voduyanh/ghinhonhanh]](https://snack.expo.dev/@voduyanh/ghinhonhanh)
 
 ## 2. Cách chạy ứng dụng
 
