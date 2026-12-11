@@ -12,19 +12,19 @@
 
 ### 1.1. Đầu vào và kết quả hiển thị
 
-Đầu vào của ứng dụng là nội dung người dùng nhập vào ô TextInput. Giao diện cần có tiêu đề Ghi nhớ nhanh, một ô nhập nội dung, nút Lưu, nút Xóa và một phần hiển thị kết quả. Khi người dùng nhấn Lưu thì nội dung sẽ được hiển thị theo dạng "Nội dung đã lưu: ...". Nếu chưa có nội dung nào được lưu thì màn hình sẽ hiện "Chưa lưu nội dung"
+Ứng dụng cho phép nhập nội dung, nhấn Lưu để hiển thị nội dung đã lưu hoặc nhấn Xóa để xóa nội dung
 
 ### 1.2. Các state và vai trò
 
-Hai state là content và result. State content dùng để lưu nội dung người dùng đang nhập trong ô văn bản, còn state result dùng để lưu kết quả sau khi người dùng nhấn nút Lưu. Nhờ có hai state này mà nội dung đang nhập và nội dung đã lưu có thể được quản lý riêng với nhau
+Sử dụng hai state content để lưu nội dung đang nhập và result để lưu nội dung sau khi nhấn Lưu
 
 ### 1.3. Luồng nhập / Lưu / Xóa
 
-Khi người dùng nhập nội dung thì content sẽ được cập nhật theo nội dung vừa nhập. Khi nhấn nút Lưu, chương trình lấy dữ liệu từ content rồi sử dụng trim() để loại bỏ khoảng trắng ở đầu và cuối. Nếu nội dung còn dữ liệu thì cập nhật vào result và hiển thị lên màn hình. Nếu người dùng nhấn nút Xóa thì cả content và result đều được đưa về rỗng, giao diện trở lại trạng thái ban đầu
+Khi nhập thì content được cập nhật, nhấn Lưu để kiểm tra và hiển thị nội dung sau khi loại bỏ khoảng trắng bằng trim(), nhấn Xóa để đưa cả hai state về rỗng
 
 ### 1.4. Đầu vào không hợp lệ và cách xử lý
 
-Một trường hợp không hợp lệ là người dùng không nhập gì hoặc chỉ nhập dấu cách rồi nhấn Lưu. Khi đó chương trình dùng trim() để kiểm tra nội dung. Nếu kết quả là chuỗi rỗng thì không lưu và thông báo cho người dùng nhập lại. Kết quả đã lưu trước đó vẫn được giữ nguyên, không bị thay thế bởi dữ liệu rỗng
+Nếu người dùng để trống hoặc chỉ nhập dấu cách thì chương trình sẽ thông báo nhập lại và giữ nguyên nội dung đã lưu trước đó
 
 ## PHẦN 2 — LẬP TRÌNH (35 ĐIỂM)
 
@@ -43,7 +43,7 @@ onPress={increase()}
 
 ### 3.2. Nguyên nhân và hiện tượng có thể xảy ra
 
-Do viết increase() có dấu ngoặc nên hàm sẽ được gọi ngay khi component thực hiện render, thay vì chờ người dùng nhấn nút. Điều này làm cho chương trình xử lý không đúng sự kiện mà mình mong muốn
+Do viết increase() có dấu ngoặc nên bị lỗi
 
 ### 3.3. Cách sửa
 
