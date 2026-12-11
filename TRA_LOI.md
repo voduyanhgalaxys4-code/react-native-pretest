@@ -16,11 +16,11 @@
 
 ### 1.2. Các state và vai trò
 
-Sử dụng hai state content để lưu nội dung đang nhập và result để lưu nội dung sau khi nhấn Lưu
+content lưu nội dung đang nhập, result lưu nội dung đã lưu.
 
 ### 1.3. Luồng nhập / Lưu / Xóa
 
-Khi nhập thì content được cập nhật, nhấn Lưu để kiểm tra và hiển thị nội dung sau khi loại bỏ khoảng trắng bằng trim(), nhấn Xóa để đưa cả hai state về rỗng
+Nhập nội dung, nhấn Lưu để hiển thị kết quả, nhấn Xóa để đưa cả hai trạng thái về rỗng.
 
 ### 1.4. Đầu vào không hợp lệ và cách xử lý
 
