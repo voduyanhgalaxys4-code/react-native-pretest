@@ -2,7 +2,7 @@
 
 ## 1. Link ứng dụng Expo
 
-[https://snack.expo.dev/@voduyanh/ghinhonhanh](https://snack.expo.dev/@voduyanh/ghinhonhanh-kiemtra)
+[https://snack.expo.dev/@voduyanh/ghinhonhanh]
 
 ## 2. Cách chạy ứng dụng
 
@@ -10,7 +10,7 @@ Chạy trên web Expo Snack
 
 **Bước 1:** Truy cập đường dẫn ứng dụng:
 
-[https://snack.expo.dev/@voduyanh/ghinhonhanh](https://snack.expo.dev/@voduyanh/ghinhonhanh-kiemtra)
+[https://snack.expo.dev/@voduyanh/ghinhonhanh]
 
 **Bước 2:** Chờ Expo Snack tải giao diện xem trước 
 
