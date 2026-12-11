@@ -24,7 +24,7 @@ Nhập nội dung, nhấn Lưu để hiển thị kết quả, nhấn Xóa để
 
 ### 1.4. Đầu vào không hợp lệ và cách xử lý
 
-Nếu người dùng để trống hoặc chỉ nhập dấu cách thì chương trình sẽ thông báo nhập lại và giữ nguyên nội dung đã lưu trước đó
+Nếu người dùng để trống hoặc chỉ nhập dấu cách thì chương trình sẽ giữ nguyên nội dung đã lưu trước đó
 
 ## PHẦN 2 — LẬP TRÌNH (35 ĐIỂM)
 
